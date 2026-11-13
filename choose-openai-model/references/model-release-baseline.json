@@ -1,0 +1,12 @@
+{
+  "baseline_date": "2026-11-13",
+  "scope": "Release date cutoff; records are verified examples, not a complete model catalog.",
+  "models": [
+    {
+      "id": "gpt-6.1-terra",
+      "released": "2026-10-26",
+      "products": ["Codex", "Work", "API"],
+      "source": "https://developers.openai.com/api/docs/changelog"
+    }
+  ]
+}
