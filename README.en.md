@@ -6,25 +6,27 @@ Choose OpenAI models and reasoning effort for your tasks, budget and account con
 
 ## Decision example
 
-**Synthetic example · 2026-12-13.** This shows how a recommendation is organized. No online model research has been performed for this example.
+**Synthetic decision · Built 2026-12-13.** A/B are fictional candidates with given conditions; no online research or model calls were performed.
 
 **Your request**
 
-> Use `$choose-openai-model` to choose a Codex model and reasoning effort.
->
-> **Task:** Fix Python data-processing code and explain the fix.
->
-> **Constraints:** Limited budget, low latency; account access is unconfirmed.
->
-> Answer in chat with sources and verification dates, without paid tests.
+> Use `$choose-openai-model` for a located Python data-processing bug. My budget is limited; I need a timely fix and explanation. Give a recommendation without paid tests.
 
-**Three questions the recommendation should answer**
+**Given candidate conditions**
 
-1. **Why compare these options?** For this fix, compare latency, relevant coding evaluations and Codex usage limits. Each reason includes the original source link, model and effort, and verification date. Source verification dates are pending in this example.
-2. **What needs account confirmation?** Available models and effort settings, remaining allowance and reset time. Record these account conditions separately from public information.
-3. **What should I choose next?** Among confirmed available candidates, first compare options suitable for a small fix with acceptable latency. For work spanning multiple files, compare higher reasoning effort as well. Name specific candidates after checking sources and account conditions.
+| Candidate | Synthetic conditions, not real account or benchmark evidence |
+| --- | --- |
+| A | Assumed authorized; default effort meets this example's budget and response needs |
+| B | Assumed authorized; higher effort available; budget and latency remain unverified |
 
-An actual response provides an evidence-based recommendation, relevant alternatives and unresolved conditions. [Read the evidence method](choose-openai-model/references/research-method.md).
+**Example recommendation**
+
+- **Start with A at default effort:** This is a located, small fix, and A's given conditions meet the constraints.
+- **Do not choose B yet:** The example has no evidence that its budget and response conditions fit.
+- **When to compare again:** For work spanning multiple files, verify B's cost and latency before comparing higher reasoning effort.
+- **Not verified:** Real model IDs, sources, prices, account allowance and reset time; source verification dates are still pending here.
+
+A real task replaces A/B with verified candidates and dated sources. This illustrates a conditional choice, not a permanent model ranking. [Read the evidence method](choose-openai-model/references/research-method.md).
 
 ## Get started
 
