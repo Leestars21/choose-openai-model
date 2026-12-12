@@ -4,6 +4,12 @@ __pycache__/
 .coverage
 *.log
 .env
+.env.*
+!.env.example
+.venv/
+.local/
+.tavily/
+.playwright-mcp/
 reports/
 snapshots/
 usage_*.json
